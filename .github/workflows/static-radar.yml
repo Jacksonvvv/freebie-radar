@@ -28,11 +28,11 @@ on:
         required: false
         default: false
   # Fork 用户在设置 ENABLE_STATIC_RADAR=true 后，可取消下方注释开启定时生成：
-  # schedule:
-  #   - cron: "17 */6 * * *"
+  schedule:
+    - cron: "17 */6 * * *"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: static-radar
